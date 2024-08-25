@@ -7,3 +7,8 @@
 
 # Установка модуля
 Установку модуля следует выполнять через [маркетплейс](https://marketplace.1c-bitrix.ru/solutions/intensa.discounts/).
+
+# Автор
+Михаил Селиванов
+email - mixalin17@yandex.ru
+tg - https://t.me/mixalin179
